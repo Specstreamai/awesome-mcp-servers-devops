@@ -896,6 +896,7 @@ Requirements:
 - [awesome](https://github.com/sindresorhus/awesome)
 - [FastMCP (jlowin)](https://github.com/jlowin/fastmcp)
 - [FastMCP (punkpeye)](https://github.com/punkpeye/fastmcp)
+- [SpecStream MCP](https://specstream.ai/docs) : Hosted MCP server and API for live web search, URL extraction, and searching 13.8M+ ready CSV datasets.
 
 ## License
 
